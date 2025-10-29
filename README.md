@@ -7,5 +7,5 @@ This is a simple Git & GitHub assignment.
 - Demonstrates git commands and workflow.
 
 ## Author
-Your Name
+Yohanes Endale
 " > README.md
